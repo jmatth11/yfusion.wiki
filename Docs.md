@@ -70,13 +70,15 @@ func (bs *BusinessSearchParams) SetAttributes(s string)
 ```
 SetAttributes - Set additional attributes to filter on.
 
-options: - hot_and_new (popular businesses that recently joined yelp) -
-request_a_quote (businesses that actively reply to request a quote inquries) -
-reservation (businesses with yelp reservations) - waitlist_reservation
-(businesses with yelp waitlist bookings) - cashback (businesses that offer yelp
-cash back) - deals (businesses offering yelp deals) - gender_neutral_restrooms
-(businesses with gender netural restrooms) - open_to_all (businesses which are
-open to all)
+options: 
+- hot_and_new (popular businesses that recently joined yelp) 
+- request_a_quote (businesses that actively reply to request a quote inquries) 
+- reservation (businesses with yelp reservations)
+- waitlist_reservation (businesses with yelp waitlist bookings)
+- cashback (businesses that offer yelp cash back)
+- deals (businesses offering yelp deals)
+- gender_neutral_restrooms (businesses with gender netural restrooms)
+- open_to_all (businesses which are open to all)
 
 #### func (*BusinessSearchParams) SetCategories
 
@@ -152,7 +154,11 @@ func (bs *BusinessSearchParams) SetPrice(s string)
 ```
 SetPrice - Set the price to filter on
 
-options: - 1 = $ - 2 = $$ - 3 = $$$ - 4 = $$$$
+options:
+- 1 = $
+- 2 = $$
+- 3 = $$$
+- 4 = $$$$
 
 You can also combine like so: "1, 2, 3" which filters results for "$, $$, $$$"
 
@@ -172,7 +178,11 @@ func (bs *BusinessSearchParams) SetSortBy(s string)
 ```
 SetSortBy - Set how the return values should be sorted
 
-options: - best_match - rating - review_count - distance
+options:
+- best_match
+- rating
+- review_count
+- distance
 
 #### func (*BusinessSearchParams) SetTerm
 
