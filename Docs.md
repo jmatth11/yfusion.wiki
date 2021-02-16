@@ -1,6 +1,6 @@
 # yfusion
 --
-    import "github.com/iCurlmyster/yfusion"
+    import "github.com/jmatth11/yfusion"
 
 
 ## Usage
